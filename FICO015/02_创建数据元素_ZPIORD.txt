@@ -1,0 +1,28 @@
+*******************************************************************************
+* 2. 创建数据元素 ZPIORD
+* 事务码：SE11
+*******************************************************************************
+
+步骤：
+1. 打开 SE11，选择"数据元素 (Data Element)"，输入 "ZPIORD"
+2. 点击"创建 (Create)"
+3. 在"定义 (Definition)"标签页中：
+   - 域 (Domain): ZPIORD
+4. 在"字段标签 (Field Label)"标签页中：
+   - 短 (Short): PI号
+   - 中 (Medium): 客户PI号
+   - 长 (Long): 客户PI号
+   - 标题 (Heading): 客户PI号
+5. 在"搜索帮助 (Search Help)"标签页中：
+   - 搜索帮助 (Search Help): ZH_PIORD (后续创建)
+   - 参数分配 (Parameter Assignment): ZPIORD -> PI_NO
+6. 在"短文本 (Short Description)"中输入：
+   - 中文：客户PI号
+   - 英文：Customer PI Number
+7. 点击"保存 (Save)"
+8. 选择包 (Package)，输入传输请求号
+9. 点击"激活 (Activate)"
+
+验证：
+- 检查激活状态为绿色
+- 检查表 DD04L 中是否存在 ZPIORD 条目

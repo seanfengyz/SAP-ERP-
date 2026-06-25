@@ -1,0 +1,32 @@
+# Secrets & env
+.env
+.env.*
+*.pem
+*credentials*
+
+# SAP local MCP (passwords) — keep on machine only
+mcp.json
+
+# Large binaries — indexed by skills via path, not in repo
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Bank parser runtime / local test
+bank_statement_parser/templates/*.csv
+bank_statement_parser/.env
+
+# Optional: exclude heavy local tools from knowledge repo
+# bank_statement_parser/
